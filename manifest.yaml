@@ -1,0 +1,11 @@
+---
+applications:
+  - name: SPA
+    path: .
+    memory: 128M
+    buildpacks:
+      - nodejs_buildpack
+    command: node server.js
+    env:
+      NODE_ENV: production
+    instances: 1
